@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-file_path = "/storage/emulated/0/Download/titanic.csv"
+file_path = "titanic.csv"
 df =pd.read_csv(file_path)
 df.info()
 df=df.drop("Cabin",axis=1)
